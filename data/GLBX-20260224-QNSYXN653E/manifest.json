@@ -1,0 +1,32 @@
+{
+    "job_id": "GLBX-20260224-QNSYXN653E",
+    "files": [
+        {
+            "filename": "condition.json",
+            "size": 37559,
+            "hash": "sha256:e839113343ad7c3b69186c07dddaf398aee3177dda730af2bde0fde6006924a9",
+            "urls": {
+                "https": "https://api.databento.com/v0/batch/download/6R8CDYPK/GLBX-20260224-QNSYXN653E/condition.json",
+                "ftp": "ftp://ftp.databento.com/6R8CDYPK/GLBX-20260224-QNSYXN653E/condition.json"
+            }
+        },
+        {
+            "filename": "metadata.json",
+            "size": 689,
+            "hash": "sha256:4dd914c6e2aef91e8c81b1d0f14f21e49889b8794c8e7c6aa2848e069995112e",
+            "urls": {
+                "https": "https://api.databento.com/v0/batch/download/6R8CDYPK/GLBX-20260224-QNSYXN653E/metadata.json",
+                "ftp": "ftp://ftp.databento.com/6R8CDYPK/GLBX-20260224-QNSYXN653E/metadata.json"
+            }
+        },
+        {
+            "filename": "glbx-mdp3-20250224-20260223.ohlcv-1h.dbn.zst",
+            "size": 393163,
+            "hash": "sha256:9b38ef25ef5535c64765d90a8af4da8879dcdcc1a868775edcf608c290819c48",
+            "urls": {
+                "https": "https://api.databento.com/v0/batch/download/6R8CDYPK/GLBX-20260224-QNSYXN653E/glbx-mdp3-20250224-20260223.ohlcv-1h.dbn.zst",
+                "ftp": "ftp://ftp.databento.com/6R8CDYPK/GLBX-20260224-QNSYXN653E/glbx-mdp3-20250224-20260223.ohlcv-1h.dbn.zst"
+            }
+        }
+    ]
+}
