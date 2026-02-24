@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { useEffect, useState } from "react";
-import { TradingChart } from "@/components/TradingChart";
+import { InteractiveTradingChart } from "@/components/InteractiveTradingChart";
 import {
     Card,
     CardContent,
@@ -110,7 +110,7 @@ export function TradingDashboard() {
                                 </div>
                             </div>
                         ) : (
-                            <TradingChart data={data} />
+                            <InteractiveTradingChart data={data} />
                         )}
                     </CardContent>
                 </Card>
